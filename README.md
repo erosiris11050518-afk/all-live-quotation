@@ -49,7 +49,13 @@ flutter build web --release --no-web-resources-cdn --dart-define=PUBLIC_SHOWCASE
 flutter build web --release --no-web-resources-cdn --base-href /仓库名/ --dart-define=PUBLIC_SHOWCASE=true
 ```
 
-目前只提供部署配置，尚未创建远程仓库或发布站点。
+已于 2026-12-12 发布客户展示版。
+
+- 网页：https://erosiris11050518-afk.github.io/all-live-quotation/
+- 仓库：https://github.com/erosiris11050518-afk/all-live-quotation
+- Android ARM64 安装包：https://github.com/erosiris11050518-afk/all-live-quotation/releases/download/v0.1.0/ALL-LIVE-v0.1.0-arm64.apk
+
+Android v0.1.0 使用测试签名的 Release 构建，约 26 MB，已在 vivo V2301A 安装并启动验证。推送 main 后，GitHub Actions 自动测试并更新客户网页；APK 需要重新构建安装。
 
 ## 安装版
 
